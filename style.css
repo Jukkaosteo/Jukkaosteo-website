@@ -19,6 +19,7 @@
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--background);color:var(--primary);font:400 1.0625rem/1.65 var(--sans)}
 h1,h2{font-family:var(--serif);line-height:1.2;margin:0 0 .6em}
+h1,h2,h3{text-wrap:balance}
 h1{font-size:clamp(2.1rem,6vw,3.5rem);font-weight:600;max-width:15ch}
 h2{font-size:clamp(1.6rem,4vw,2.25rem);font-weight:500}
 h3{font:600 1.25rem/1.35 var(--sans);margin:0 0 .5em}
@@ -27,7 +28,7 @@ h1,h2,h3,summary{overflow-wrap:break-word}
 a{color:var(--primary)}
 a:focus-visible,summary:focus-visible{outline:3px solid var(--primary);outline-offset:3px;border-radius:4px}
 
-.wrap{max-width:1100px;margin:0 auto;padding:0 1.25rem}
+.wrap{max-width:85ch;margin:0 auto;padding:0 1.25rem}
 .skip{position:absolute;left:-999px;top:0}
 .skip:focus{left:1rem;top:1rem;z-index:10;background:var(--primary);color:var(--background);padding:.5rem 1rem;border-radius:8px}
 
@@ -47,7 +48,7 @@ nav a:hover{text-decoration:underline}
 /* Buttons */
 .btn{display:inline-block;background:var(--accent);color:#fff;font:600 1rem/1.5 var(--sans);padding:.7rem 1.25rem;border-radius:8px;text-decoration:none}
 .btn:hover{background:var(--accent-hover)}
-.btn.ghost{background:transparent;color:var(--primary);box-shadow:inset 0 0 0 2px var(--primary)}
+.btn.ghost{background:color:var(--primary);box-shadow:inset 0 0 0 2px var(--primary)}
 .btn.ghost:hover{background:var(--surface)}
 
 /* Sections */
@@ -69,6 +70,40 @@ nav a:hover{text-decoration:underline}
   .spine{display:block}
 }
 
+.background {
+  background-size: cover;        /* Fills the section while keeping aspect ratio */
+  background-position: center top;   /* Centers the image instead of anchoring top-left */
+  background-repeat: no-repeat;  /* Prevents tiling */
+  min-height: 400px;             /* Ensures the section actually has height */
+}
+.background-text {
+  background-color: rgba(0, 0, 0, 0.4); /* Black at 60% opacity; text stays 100% solid */
+  color: #ffffff;
+  padding: 20px 28px;
+  border-radius: 8px;
+  }
+  
+.texture-section {
+  position: relative;
+  overflow: hidden;}
+
+
+.texture-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("texture-green.jpg");
+  background-repeat: repeat;
+  background-size: 1900px;
+  opacity: 0.35; 
+  pointer-events: none;  
+}
+
+.texture-section > * {
+  position: relative;
+  z-index: 1;            /* Keeps text and content cleanly above the texture */
+}
+
 .cols{display:grid;gap:2rem;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
 .cols>div{border-top:4px solid var(--secondary);padding-top:1rem}
 
@@ -77,7 +112,11 @@ nav a:hover{text-decoration:underline}
 .steps li::before{content:counter(step);display:flex;align-items:center;justify-content:center;width:2.5rem;height:2.5rem;margin-bottom:.75rem;border-radius:50%;background:var(--primary);color:var(--background);font:600 1rem var(--sans)}
 
 .about{display:grid;gap:2rem;align-items:center}
-.photo{aspect-ratio:4/5;max-width:260px;width:100%;display:flex;align-items:center;justify-content:center;padding:1rem;text-align:center;border-radius:12px;background:var(--background)}
+.photo{width: 100%;
+  max-width: 300px;
+  height: auto;
+  border-radius: 16px;
+  display: block;}
 @media(min-width:760px){.about{grid-template-columns:260px 1fr}}
 
 details{border-top:1px solid var(--secondary);padding:.5rem 0}
