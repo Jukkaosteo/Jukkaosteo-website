@@ -4,19 +4,20 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Jukka Pasanen, osteopaatti ja hieroja | Tapiola</title>
-  <meta name="description" content="Osteopatiaa ja hierontaa vamman, leikkauksen tai pitkittyneen kivun jälkeen. Voit varata ajan suoraan, lähetettä ei tarvita.">
+  <meta name="description" content="Asiantuntevaa osteopatiaa, auttaakseen saavuttamaan tavoitteesi.">
   <meta name="theme-color" content="#F6F1E7">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header>
     <div class="wrap bar">
-      <a class="brand" href="#">Jukka Pasanen</a>
+      <a class="brand" href="index.html">Jukka Pasanen, Osteopaatti</a>
       <nav aria-label="Päävalikko">
         <ul>
-           <li><a href="#keta">Tietoa minusta</a></li>
-          <li><a href="#vastaanotto">Vastaanotto</a></li>
-          <li><a href="#ukk">Yhteystiedot</a></li>
+           <li><a href="index.html#keta">Tietoa minusta</a></li>
+
+          <li><a href="#yhteistiedot">Yhteystiedot</a></li>
+          <li><a href="index.html">Etusivu</a></li>
         </ul>
       </nav>
 
@@ -25,22 +26,32 @@
   </header>
 
     <main id="sisalto">
-    <section class="block">
+    <section class="block tint">
       <div class="wrap">
         
-        <h2>Varaa aika</h2>
+        <h2 class="b">Varaa aika</h2>
         
-<div class="actions" id="nettivaraus6-container"></div>
+<iframe width="100%" frameborder="0"
+src="https://varaa.timma.fi/reservation/jukkaosteo"
+id="reservationIframe23598"></iframe>
+  
+<script src="https://cdnjs.cloudflare.com/ajax/libs/
+iframe-resizer/2.8.3/iframeResizer.min.js">
+</script>
+  
+<script type="text/javascript">
+iFrameResize({checkOrigin: false},
+'#reservationIframe23598');
+</script>
+
+<!-- <div class="actions" id="nettivaraus6-container"></div>
 <script type="text/javascript" src="https://nettivaraus6.ajas.fi/scripts/iframe-embed.php?lid=6713f64b64c5&lang=fi"></script>
-      </div>
+#      </div> -->
         
 
       </div>
     </section>
 
-    <section class="block tint" id="keta">
-      <div class="wrap">
-    </section>
 
     <section class="block" id="vastaanotto">
       <div class="wrap">
@@ -48,11 +59,11 @@
         <ol class="steps">
           <li>
             <h3>Kuuntelen ja tutkin</h3>
-            <p>Kerro, mitä on tapahtunut ja mikä arjessa on vaikeaa. Tutkin liikkumistasi ja kehosi kuormittumista kokonaisuutena.</p>
+            <p>Haastattelen terveydentilastasi ja terveydestäsi, mitä on tapahtunut ja mikä arjessa on vaikeaa. Tutkin liikkumistasi ja kehosi kuormittumista kokonaisuutena.</p>
           </li>
           <li>
             <h3>Hoidan ja selitän</h3>
-            <p>Hoito tehdään käsin. Kerron, mitä teen ja miksi, jotta ymmärrät, mitä kehossasi tapahtuu.</p>
+            <p>Tutkin miten kehosi liikkuu ja joustaa, hoidan ja kerron, mitä löysin. Lopuksi sovimme jatkosta.</p>
           </li>
           <li>
             <h3>Sovimme jatkosta</h3>
@@ -64,11 +75,17 @@
 
 
 
-    <section class="block dark" id="varaa">
+    <section class="block dark texture-section" id="yhteistiedot">
       <div class="wrap">
-        <h2>Varaa aika</h2>
-        <p>Voit varata ajaan. Jos et ole varma, sopiiko osteopatia tilanteeseesi, kysy rohkeasti.</p>
-        <p><a href="mailto:info@jukkaosteo.fi">info@jukkaosteo.fi</a></p>
+  
+        <h2>Yhteystiedot</h2>
+        <p>Puhelin: +358 45 11 44 896</p>
+        <p>Sähköposti: <a href="mailto:info@jukkaosteo.fi">info@jukkaosteo.fi</a></p>
+        <p><b>Vastaanotto:</b></p>
+        <p>Länsituuli 1 <br>
+   2. kerros (Boffice-toimitilat) Tapiolan Osteopatia <br>
+       Tapiola 02100 Espoo</p>
+        <a class="btn" href="index.html">Etusivulle</a>
       </div>
     </section>
   </main>
@@ -76,8 +93,8 @@
   <footer>
     <div class="wrap foot">
       <p>© 2026 JukkaOsteo</p>
-      <p><a href="#">Tietosuojaseloste</a></p>
-      <p><a href="#">Instagram</a></p>
+      <p><a href="tietosuojaseloste.html">Tietosuojaseloste</a></p>
+      <p><a href="https://www.instagram.com/jukkaosteo">Instagram</a></p>
     </div>
   </footer>
     </section>
